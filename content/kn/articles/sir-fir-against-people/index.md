@@ -2,7 +2,7 @@
 title: ಎಸ್‌ಐಆರ್ - ಜನರ ವಿರುದ್ಧ ಹೇರಿರುವ ಎಫ್‌ಐಆರ್!
 slug: sir-fir-against-people
 date: 2026-11-30T12:40:00+05:30
-lastmod: 2026-12-04T12:40:00+05:30
+lastmod: 2026-11-30T12:40:00+05:30
 draft: false
 description: ಮುಖ್ಯ ಚುನಾವಣಾ ಆಯುಕ್ತರ ಏಕಪಕ್ಷೀಯ ಕಾರ್ಯವೈಖರಿ ಮತ್ತು ಎಸ್‌ಐಆರ್ ವಿವಾದ
 author: Admin
